@@ -1,0 +1,9 @@
+{
+  "robots": 12,
+  "tasks_hour": 68,
+  "aisles": 8,
+  "avg_trip_min": 6,
+  "chargers": 3,
+  "battery_hours": 5,
+  "congestion_pct": 20
+}
